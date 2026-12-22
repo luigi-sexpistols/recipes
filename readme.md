@@ -46,9 +46,8 @@ folder's `_index.tex`.
 \indexbyrecipe{meat!beef}
 \indexbyrecipe{starch!rice}
 
-Source: https://example.com/link/to/recipe
-
 Serves: 4
+Source: https://example.com/link/to/recipe
 
 \subsection{Ingredients}
 
