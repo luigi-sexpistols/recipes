@@ -42,15 +42,13 @@ folder's `_index.tex`.
 \clearpage
 \section{Recipe Name}
 
-\index{author!John Doe}
-\index{meat!beef!steak}
-\index{starch!rice}
-\index{country!Mexico}
-\index{stew}
-  
+\indexbyrecipe{source!example.com}
+\indexbyrecipe{meat!beef}
+\indexbyrecipe{starch!rice}
+
 Source: https://example.com/link/to/recipe
 
-Recipe notes go here.
+Serves: 4
 
 \subsection{Ingredients}
 
@@ -59,13 +57,15 @@ Recipe notes go here.
     \item \sfrac{1}{2} tbsp stuff
 \end{itemize}
 
-Ingredient notes go here
-
 \subsection{Method}
 
 \begin{enumerate}
     \item Do a thing at \celsius{180}.
     \item Do another thing.
 \end{enumerate}
+
+\subsection{Notes}
+
+Any extra tips or make-ahead notes go here.
 ```
 
